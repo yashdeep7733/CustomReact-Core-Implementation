@@ -3,7 +3,7 @@
 function customRender(reactElement, container) {
 
     /*
-    
+
     A simple implementation that only handles anchor elements with specific props and children
     const domElement = document.createElement(reactElement.type)
     domElement.innerHTML = reactElement.children
@@ -26,7 +26,7 @@ function customRender(reactElement, container) {
     container.appendChild(domElement)
 }
 
-// Element to be rendered
+// Element to be rendered alr
 
 const reactElement = {
     type: 'a',
